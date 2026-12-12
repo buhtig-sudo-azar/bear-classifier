@@ -1,3 +1,5 @@
-fastai
+fastai==2.8.12
+fastcore==2.3.14
+torch==2.14.1
 voila
 ipywidgets
